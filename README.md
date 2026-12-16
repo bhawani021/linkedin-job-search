@@ -17,10 +17,10 @@ The repository provides a faster starting point for discovering opportunities ac
 ### 2. Senior Engineering Management
 
 ```text
-("Engineering Manager" OR "Senior Engineering Manager" OR "Senior Director" OR "Engineering Lead")
+("Engineering Manager" OR "Senior Director" OR "Engineering Lead")
 ```
 
-[Search Jobs](https://www.linkedin.com/jobs/search/?keywords=%28%22Engineering%20Manager%22%20OR%20%22Senior%20Engineering%20Manager%22%20OR%20%22Senior%20Director%22%20OR%20%22Engineering%20Lead%22%29) | [Search Posts](https://www.linkedin.com/search/results/content/?keywords=Hiring%20AND%20%28%22Engineering%20Manager%22%20OR%20%22Senior%20Engineering%20Manager%22%20OR%20%22Senior%20Director%22%20OR%20%22Engineering%20Lead%22%29)
+[Search Jobs](https://www.linkedin.com/jobs/search/?keywords=%28%22Engineering%20Manager%22%20OR%20%22Senior%20Director%22%20OR%20%22Engineering%20Lead%22%29) | [Search Posts](https://www.linkedin.com/search/results/content/?keywords=Hiring%20AND%20%28%22Engineering%20Manager%22%20OR%20%22Senior%20Director%22%20OR%20%22Engineering%20Lead%22%29)
 
 ### 3. Principal, Staff & Distinguished Engineering
 
